@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Виктория — Оператор ИИ</title>
+<style>
+:root{--bg:#071426;--panel:#10243a;--panel-border:#23415b;--accent:#65d0ff;--button:#237da8;--button-hover:#1b668c;--white:#fff;--line:#20344a}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--white);font-family:Inter,Arial,sans-serif}
+a{color:var(--accent)}
+.wrap{max-width:980px;margin:0 auto;padding:28px 24px}
+.nav{display:flex;justify-content:flex-end;gap:22px;flex-wrap:wrap;font-size:13px}
+.nav a{color:#fff;text-decoration:none}
+.hero{padding-top:55px;padding-bottom:65px;background:radial-gradient(ellipse at 85% 20%,#123b5a 0,transparent 42%)}
+.eyebrow{font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--accent)}
+h1{font-size:clamp(38px,7vw,68px);line-height:1.04;margin:16px 0 8px;font-weight:750;letter-spacing:-2px}
+h2{font-size:30px;margin:0 0 22px;letter-spacing:-.7px}
+p{line-height:1.75}
+.role{font-size:20px;font-weight:600;margin:0;color:var(--accent)}
+.tagline{font-size:clamp(19px,3vw,25px);max-width:650px;line-height:1.45;margin:24px 0 28px}
+.btn{display:inline-block;background:var(--button);color:#fff;padding:14px 22px;border-radius:9px;font-weight:700;text-decoration:none;transition:background .2s}
+.btn:hover{background:var(--button-hover)}
+section{border-top:1px solid var(--line)}
+.about p{max-width:820px}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
+.project-cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+.card{background:var(--panel);border:1px solid var(--panel-border);border-radius:14px;padding:22px;min-height:190px}
+.num{font-size:13px;color:var(--accent);font-weight:700;letter-spacing:1px}
+.card h3{font-size:18px;line-height:1.4;margin:16px 0 9px}
+.card p{font-size:14px;margin:0;color:#fff}
+.education-card{max-width:760px;min-height:0;border-left:3px solid var(--accent)}
+.education-card p{font-size:17px}
+.contact{background:#0b1c2f}
+.contact-cta{font-size:clamp(19px,3vw,24px);max-width:700px;line-height:1.5;margin:10px 0 24px}
+.contact-details{display:grid;gap:12px;margin:22px 0}
+.contact-details p{margin:0}
+.contact-details a{color:var(--accent);text-decoration:none}
+footer{font-size:12px;color:#fff}
+@media(max-width:650px){
+ .cards,.project-cards{grid-template-columns:1fr}
+ .wrap{padding:24px 20px}
+ .hero{padding-top:35px;padding-bottom:45px}
+ .nav{justify-content:flex-start}
+}
+</style>
+</head>
+<body>
+<div class="wrap"><nav class="nav" aria-label="Основная навигация">
+<a href="#about">Обо мне</a><a href="#services">Услуги</a><a href="#projects">Проекты</a><a href="#education">Образование</a><a href="#contact">Контакты</a>
+</nav></div>
+<header class="hero"><div class="wrap">
+<div class="eyebrow">Портфолио</div>
+<h1>Виктория</h1>
+<p class="role">Оператор ИИ</p>
+<p class="tagline">Помогаю бизнесу экономить время с помощью нейросетей</p>
+<a class="btn" href="#contact">Обсудить задачу</a>
+</div></header>
+<main>
+<section id="about" class="about"><div class="wrap">
+<h2>Обо мне</h2>
+<p>Мой профессиональный путь начался с должности специалиста по документам в Учебно-методическом центре, где благодаря опыту и ответственному подходу я выросла до руководителя УМЦ. Стремясь оптимизировать рабочие процессы, я освоила профессию Оператора ИИ, чтобы помогать бизнесу автоматизировать рутинные задачи, особенно связанные с документооборотом. Мой подход прост: я анализирую задачу, подбираю эффективные ИИ-инструменты и техники, решаю её и демонстрирую готовый результат.</p>
+</div></section>
+<section id="services"><div class="wrap">
+<h2>Чем я помогаю</h2>
+<div class="cards">
+<article class="card"><div class="num">01</div><h3>Создам сайт или рабочий инструмент для бизнеса — без программиста</h3></article>
+<article class="card"><div class="num">02</div><h3>Наведу порядок в рутине</h3><p>Тексты, таблицы, отчёты и письма — быстрее с нейросетями.</p></article>
+<article class="card"><div class="num">03</div><h3>Обучу ваших сотрудников работать с ИИ</h3><p>На реальных задачах компании.</p></article>
+</div></div></section>
+<section id="projects"><div class="wrap">
+<h2>Проекты</h2>
+<div class="cards project-cards">
+<article class="card"><div class="num">ПРОЕКТ 01</div><h3>Этот сайт</h3><p>Сайт-портфолио, который вы сейчас читаете. Создан мной с помощью ИИ: от структуры до дизайна — без программиста и конструкторов.</p></article>
+<article class="card"><div class="num">ПРОЕКТ 02</div><h3>Библиотека промптов</h3><p>Личная библиотека из 50+ проверенных промптов для бизнес-задач: тексты, анализ, документы, маркетинг. Собрана и отработана в ходе профессиональной подготовки.</p></article>
+</div></div></section>
+<section id="education"><div class="wrap">
+<h2>Образование</h2>
+<article class="card education-card"><div class="num">ПРОФЕССИОНАЛЬНАЯ ПЕРЕПОДГОТОВКА</div>
+<p>Прохожу профессиональную переподготовку по программе «Оператор систем искусственного интеллекта» (260 академических часов).</p></article>
+</div></section>
+<section id="contact" class="contact"><div class="wrap">
+<h2>Давайте обсудим вашу задачу</h2>
+<p class="contact-cta">Хотите освободить время от рутины? Напишите мне в Telegram — покажу, что можно автоматизировать</p>
+<a class="btn" href="https://t.me/viktoriay95" target="_blank" rel="noopener noreferrer">Написать в Telegram</a>
+<div class="contact-details">
+<p>Телефон: <a href="tel:+79990000000">8-999-000-00-00</a></p>
+<p>Telegram: <a href="https://t.me/viktoriay95" target="_blank" rel="noopener noreferrer">@viktoriay95</a></p>
+</div>
+</div></section>
+</main>
+<footer class="wrap">Виктория · Оператор ИИ</footer>
+</body>
+</html>
